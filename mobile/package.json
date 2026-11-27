@@ -1,0 +1,9 @@
+{
+  "name": "techstore-mobile",
+  "displayName": "TechStore",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contenedor Cordova de la aplicacion React",
+  "devDependencies": { "cordova": "12.0.0", "cordova-android": "13.0.0" },
+  "cordova": { "platforms": ["android"] }
+}

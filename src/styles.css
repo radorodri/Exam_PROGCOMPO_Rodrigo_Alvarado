@@ -1,0 +1,15 @@
+:root { color-scheme: light; }
+body { background: #f4f6f9; color: #17283b; }
+.site-header { background: #15263a; color: #fff; }
+.site-header a { color: #e1e9f3; text-decoration: none; }
+.site-header a:hover, .site-header a:focus-visible { text-decoration: underline; color: #fff; }
+.brand { font-size: 1.45rem; font-weight: 800; letter-spacing: -.04em; }
+.brand-dot { color: #77b7ff; }
+.hero { background: linear-gradient(120deg, #172b43, #285687); color: #fff; }
+.eyebrow { text-transform: uppercase; letter-spacing: .065em; font-size: .72rem; font-weight: 700; color: #385a7e; margin-bottom: .45rem; }
+.section-block { margin-top: 2.5rem; scroll-margin-top: 1rem; }
+.product-card { border-color: #dbe3eb; }
+.product-image { height: 150px; object-fit: contain; padding: 1rem; background: #eaf0f6; }
+.card { border-color: #dbe3eb; }
+.site-footer { background: #15263a; color: #d6e1ed; }
+@media (max-width: 575px) { .site-header nav { font-size: .9rem; } .hero h1 { font-size: 2rem; } }
