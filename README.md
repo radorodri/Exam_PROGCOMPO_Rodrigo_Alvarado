@@ -137,7 +137,7 @@ Las solicitudes se almacenan en `usuarios/{uid}/solicitudes/{id}` en Firestore, 
 
 - [**Repositorio**](https://github.com/radorodri/Exam_PROGCOMPO_Rodrigo_Alvarado).
 - [**Aplicación web**](https://unrivaled-mochi-b9589d.netlify.app/) (Netlify).
-- **APK Android:** Adjunto al .RAR .
+- **APK Android:** Adjunto al .Zip .
 
 ## Información académica
 
